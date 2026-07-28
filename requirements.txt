@@ -1,0 +1,11 @@
+# analysis + figures (no GPU needed)
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
+python-igraph>=0.10        # local clustering coefficients in edge_definition.py
+
+# extraction pipeline only (cluster; GPU)
+# torch                    # install matching your CUDA
+# transformers<4.53        # >=4.53 changes hook return signature
+# sae-lens>=6.46
+# datasets                 # streams monology/pile-uncopyrighted

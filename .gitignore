@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+slurm_logs/
+results/**/*.npz
+# full metric tables (regenerable; see README "Full pipeline")
+**/graph_metrics_all_layers.tsv
+**/degree_sparse_all_layers.tsv
